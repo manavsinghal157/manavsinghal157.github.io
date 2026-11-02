@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Scaling RL at Sarvam! Previously, evaluted LLMs to automate coding at Microsoft Research.
+Scaling RL at Sarvam! Previously, evaluated LLMs to automate coding at Microsoft Research.
 
 I am a passionate runner and an occasional blogger.
 
