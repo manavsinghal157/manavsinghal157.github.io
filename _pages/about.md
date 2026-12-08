@@ -15,6 +15,7 @@ I am a passionate runner and an occasional blogger.
 <div style="height:275px;width:775px;border:none;font:16px/26px Georgia, Garamond, Serif;overflow:auto;">
 <font size="2"> 
 <ul>
+<li><strong>November, 2026</strong>: Completed my first ultra-marathon (50k) in the hills of Malnad!</li>
 <li><strong>March, 2026</strong>: Post-trained two MoE models built from scratch: <a href="https://huggingface.co/sarvamai/sarvam-30b" style="color: black; text-decoration: underline;">Sarvam-30B</a> and <a href="https://huggingface.co/sarvamai/sarvam-105b" style="color: black; text-decoration: underline;">Sarvam-105B</a>!</li>
 <li><strong>July, 2024</strong>: Our work <a href="https://arxiv.org/abs/2401.15963" style="color: black; text-decoration: underline;">NoFunEval</a> has been accepted at <a href="https://colmweb.org/" style="color: black; text-decoration: underline;">COLM 2024</a>!</li>
 <li><strong>Jan, 2024</strong>: <a href="https://arxiv.org/abs/2401.15963" style="color: black; text-decoration: underline;">Pre-Print</a> on NoFunEval: Funny How Code LMs Falter on Requirements Beyond Functional Correctness is now out on Arxiv. Check out our <a href="https://twitter.com/ManavSinghal157/status/1753019213759836240" style="color: black; text-decoration: underline;">tweet</a>!</li>

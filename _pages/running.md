@@ -9,6 +9,7 @@ Some fun runs I have completed:
 
 | Race                      | Distance      | Location     | Year |
 |---------------------------|---------------|--------------|------|
+| Malnad Ultra              | 50 km         | Chikmagalur  | 2026 |
 | NMDC Hyderabad Marathon   | Full Marathon | Hyderabad    | 2026 |
 | Ooty Trail                | 30 km         | Ooty         | 2026 |
 | Tata Mumbai Marathon      | Half Marathon | Mumbai       | 2026 |
